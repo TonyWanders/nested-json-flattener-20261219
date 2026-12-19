@@ -46,7 +46,7 @@ function convert(text: string): string {
     for (const [k, v] of flat[i]) cells[index.get(k)!] = v;
     lines[i + 1] = cells.join(",");
   }
-  return lines.join("\n");
+  return lines.join("\n") + "\n";
 }
 
 let inputs: string[] = [];
